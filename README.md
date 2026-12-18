@@ -1,44 +1,18 @@
-# Sahavia — Showcase
+# Sahavia — AI automation & growth systems for small businesses
 
-**Sahavia** is the startup I co-founded: one team that runs a business's
-entire customer system, A to Z — tech and non-tech — so owners never miss a
-customer and never juggle five vendors. *Pick one service, a bundle, or the
-complete package.*
+Sahavia is the B2B technology services startup I co-founded in Delhi, India. We give small and medium businesses the complete package: AI websites, chatbots and AI front desks, automation workflows, CRM and management systems, marketing, sales support and consultancy.
 
-- **Build** — AI-powered websites, e-commerce stores, management systems
-  (bookings, billing, CRM, orders), brand & design
-- **Automate** — AI front desk on WhatsApp/calls/web, chatbots, AI calling,
-  workflows, automation schedules (order & delivery updates, reminders,
-  follow-ups). Our AI always identifies itself; a human is one tap away
-- **Grow** — marketing, sales systems, social media management (Instagram
-  handling, reel shoots, content), reviews, video, consultancy
+- Live site: https://sahavia-website.vercel.app
+- Instagram: @sahaviahq
+- LinkedIn: https://www.linkedin.com/company/sahaviahq
 
-## Segment systems
+## What we build
+- AI front desk: a chatbot that answers customers, captures leads and books appointments 24×7 (our entry demo)
+- Business websites with automation built in — order status, follow-ups, reminders
+- Management systems for clinics, coaching institutes, hotels and stores
+- Marketing, social media and content systems for local brands
 
-| Segment | What Sahavia builds |
-|---|---|
-| Clinics & hospitals | Management system + booking front desk |
-| Coaching | Institute management system |
-| Hotels | Menu + booking + customer management |
-| Restaurants/cafés/bars | Digital menu + table booking + WhatsApp ordering + Instagram handling |
-| Clothing stores | Online clothing store |
-| E-commerce | AI automation schedules for orders/delivery |
-| Startups | Launch package |
+## My role
+I own the tech stack: chatbots, AI automation, workflows and the company website. My co-founder Rudra Pratap Mehla leads sales, marketing and client success.
 
-## Links
-
-- Live site: [sahavia-website.vercel.app](https://sahavia-website.vercel.app)
-- LinkedIn: [linkedin.com/company/sahaviahq](https://www.linkedin.com/company/sahaviahq)
-- Instagram: [@sahaviahq](https://www.instagram.com/sahaviahq/)
-
-## Founders
-
-Suryansh Thakur — tech & product; Rudra Pratap Mehla — growth & client success.
-
-## Scope
-
-Showcase/documentation repo — client systems are private; demos on the live site are labelled DEMO.
-
-Demo first, pay later. Pricing confirmed in a free consultation, in writing.
-
-*We grow together. Aapka business, hamari zimmedari.*
+Built with Next.js, deployed on Vercel. Client work and demos: see my portfolio — https://beingcrazyasalways.github.io/Suryansh-Portfolio/
